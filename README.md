@@ -1,12 +1,12 @@
-# 🍕 Pizza Sales Dashboard — Power BI
+### 🍕 Pizza Sales Dashboard — Power BI
 
-## 📊 Project Overview
+### 📊 Project Overview
 
 The **Pizza Sales Dashboard** is an interactive Business Intelligence (BI) solution developed using **Microsoft Power BI** to analyze sales performance, customer ordering behavior, and product trends.
 
 This dashboard transforms raw transactional data into meaningful business insights to support data-driven decision making.
 
-## 🎯 Project Objectives
+### 🎯 Project Objectives
 
 - Analyze overall pizza sales performance
 - Identify best and worst selling pizzas
@@ -14,7 +14,7 @@ This dashboard transforms raw transactional data into meaningful business insigh
 - Monitor revenue and order trends
 - Provide interactive filtering for business analysis
 
-## 📈 Key Performance Indicators (KPIs)
+### 📈 Key Performance Indicators (KPIs)
 
 The dashboard highlights important business metrics:
 
@@ -26,33 +26,33 @@ The dashboard highlights important business metrics:
 
 These KPIs help evaluate overall business performance quickly.
 
-## 📊 Dashboard Features
+### 📊 Dashboard Features
 
-### 🔹 Sales Performance Analysis
+#### 🔹 Sales Performance Analysis
 - Daily order trend visualization
 - Monthly sales trend analysis
 - Revenue tracking over time
 
-### 🔹 Category Analysis
+#### 🔹 Category Analysis
 - Sales distribution by pizza category
 - Identification of top-performing categories
 - Comparative performance insights
 
-### 🔹 Size Analysis
+#### 🔹 Size Analysis
 - Sales contribution by pizza size
 - Customer preference understanding
 
-### 🔹 Product Performance
+#### 🔹 Product Performance
 - Best-selling pizzas
 - Least-performing pizzas
 - Category-wise order comparison
 
-### 🔹 Interactive Filters
+#### 🔹 Interactive Filters
 - Pizza Category slicer
 - Date range filter
 - Dynamic visual updates
 
-## 🧰 Tools & Technologies Used
+### 🧰 Tools & Technologies Used
 
 - Microsoft Power BI
 - Data Modeling
@@ -60,13 +60,13 @@ These KPIs help evaluate overall business performance quickly.
 - Data Visualization
 - Business Intelligence Techniques
 
-## 🖼️ Dashboard Preview
+### 🖼️ Dashboard Preview
 
 <img width="1332" height="725" alt="dashboard1 png" src="https://github.com/user-attachments/assets/2ef2194f-915f-4b6b-999b-842022408e70" />
 <img width="1333" height="730" alt="dashboard2 png" src="https://github.com/user-attachments/assets/719acad4-ae6a-4db5-a7e5-1507e8b9f5d4" />
 
 
-## 🚀 How to Use
+### 🚀 How to Use
 
 1. Download the `.pbix` file from this repository.
 2. Install **Power BI Desktop**.
@@ -75,19 +75,19 @@ These KPIs help evaluate overall business performance quickly.
 5. Select **Pizza Sales Dashboard.pbix**.
 6. Refresh data if required.
 
-## 💡 Business Insights Generated
+### 💡 Business Insights Generated
 
 - Classic pizza category contributes the highest sales.
 - Large-size pizzas generate the maximum revenue.
 - Weekend evenings show peak ordering activity.
 - Seasonal monthly variations affect total orders.
 
-## 👩‍💻 Author
+### 👩‍💻 Author
 
 **Yasaswi Yeddula**
 Aspiring Data Scientist & Analyst | AI & ML | Gen AI
 
-## ⭐ Project Purpose
+### ⭐ Project Purpose
 
 This project demonstrates practical skills in:
 
